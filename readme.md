@@ -56,6 +56,7 @@ It automatically adjusts the position of a solar panel to maximize sunlight expo
 - Add **dual-axis tracking** (4 LDRs + 2 servos).
 - Integrate **RTC or GPS** for time-based tracking.
 - Optimize with **smart algorithms** for efficiency.
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/bf86c55e-3989-44c9-b617-d6ae1656b3fa" />
 
 ---
 
